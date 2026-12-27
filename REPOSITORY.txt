@@ -1,0 +1,12 @@
+Potato Doctor — GitHub Repository Information
+
+GitHub repository URL: ADD_YOUR_GITHUB_REPOSITORY_LINK_HERE
+
+Before submitting:
+1. Create or open your GitHub repository for this Potato Doctor project.
+2. Push the project source code and documentation to GitHub.
+3. Copy the repository's HTTPS URL (for example: https://github.com/USERNAME/REPOSITORY).
+4. Replace the placeholder URL above with your real repository URL.
+5. Save this file as REPOSITORY.txt.
+
+Do not submit the placeholder. The repository URL must point to your actual project repository and should be accessible to your instructor.
